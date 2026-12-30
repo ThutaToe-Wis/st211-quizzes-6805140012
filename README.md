@@ -4,8 +4,6 @@
 **Student ID:** 6805140012  
 **Course:** ST211
 
-Labs completed together with Ko Koe (6805140014).
-
 ## Labs
 
 - Lab 01
